@@ -1,0 +1,7 @@
+# TEAM 5
+|sl.no|student name|student USN|roll.no|E-mail|
+|-----|------------|-----------|-------|------|
+|1|Neha Bhat|01fe21bcs194|1210|01fe21bcs194@kletech.ac.in|
+|2|Maanasi Shastri|01fe21bcs210|1226|01fe21bcs210@kletech.ac.in|
+|3|Sahil Deepak|01fe21bcs211|1227|01fe21bcs211@kletech.ac.in|
+|4|Rahul B Sajjan|01fe21bei024|1265|01fe21bei024@kletech.ac.in|
