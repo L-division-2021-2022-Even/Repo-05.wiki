@@ -9,8 +9,8 @@
 # Information Collected by various sources
 |Sl.no|project/ideas|function/work|Electrical component and mechanical component|mechanism|link|
 |-----|-------------|-------------|---------------------------------------------|---------|----|
-|1|Walking insect bot| moves from one place to another, detecting obstacles and avoiding them| battery, motor, wire, bolt, nuts, black tape| The walking robot is driven by two stepper motors. A 4-bar Watt's chain forms the kinematic chain for the legs, and is actuated by a cam mechanism and transmission bar| https://youtu.be/cEIGRkjQNeg |
-|2|crawling bot|crawls in random direction, detecting obstacles and avoiding them||https://youtu.be/e246oEcGAxg|
+|1|Walking insect bot| moves from one place to another, detecting obstacles and avoiding them| battery, motor, wire, bolt, nuts, black tape, Arduino| The walking robot is driven by two stepper motors. A 4-bar Watt's chain forms the kinematic chain for the legs, and is actuated by a cam mechanism and transmission bar| https://youtu.be/cEIGRkjQNeg |
+|2|crawling bot|crawls in random direction, detecting obstacles and avoiding them|wires, battery, motor, ultrasonic sensor,3d parts, Arduino|It uses an ultrasonic sensor to detect obstacles and always try to walk in the direction with the most space.|https://youtu.be/e246oEcGAxg|
 
 
 
